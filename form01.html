@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>បំពេញព័ត៌មានផ្ទាល់ខ្លួន</title>
+    <style>
+        body{
+            margin: 50px;
+            margin-top: 20px;
+            margin-inline: 10%;
+        }
+        label{
+            display: block;
+            margin-top: 15px;
+        }
+        input, select{
+            width: 100%;
+            box-sizing: border-box;
+            padding: 8px;
+        }
+        fieldset{
+            width: 60%;
+            background-color: lightslategray;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="get" target="_blank" enctype="text/plain">
+    <div style="display: flex; gap: 20%;">
+        <div>
+        <h2>ព័ត៌មានផ្ទាល់ខ្លួន</h2>
+            <label for="">គោត្តនាម និងនាម*;</label>
+            <input type="text" value="" required placeholder="ចាន់ រតនា">
+            <label for="">គោត្តនាម និងនាម (ភាសាអង់គ្លេស)*;</label>
+            <input type="text" value="" placeholder="Chan Rothana">
+            <label for="">ភេទ*;</label>
+            <select name="ភេទ" id="ភេទ">
+                <option value="ភេទ">ភេទ</option>
+                <option value="ប្រុស">ប្រុស</option>
+                <option value="ស្រី">ស្រី</option>
+            </select>
+            <label for="">ថ្ងៃខែឆ្នាំកំណើត*;</label>
+            <div style="display: flex;">
+                <input type="date" name="" id="">
+            </div>
+            <label for="">ទីកន្លែងកំណើត*;</label>
+            <select name="សូមជ្រើសរើសខេត្ត/ក្រុង" id="សូមជ្រើសរើសខេត្ត/ក្រុង">
+                <option value="">សូមជ្រើសរើសខេត្ត/ក្រុង</option>
+                <option value="">រាជធានីភ្នំពេញ</option>
+                <option value="">បន្ទាយមានជ័យ</option>
+                <option value="">បាត់ដំបង</option>
+                <option value="">កំពង់ចាម</option>
+                <option value="">កំពង់ឆ្នាំង</option>
+                <option value="">កំពង់ស្ពឺ</option>
+                <option value="">កំពង់ធំ</option>
+                <option value="">កំពត</option>
+                <option value="">កណ្ដាល</option>
+                <option value="">កោះកុង</option>
+                <option value="">កែប</option>
+                <option value="">ក្រចេះ</option>
+                <option value="">មណ្ឌលគីរី</option>
+                <option value="">ឧត្តរមានជ័យ</option>
+                <option value="">ប៉ៃលិន</option>
+                <option value="">ព្រះសីហនុ</option>
+                <option value="">ព្រះវិហារ</option>
+                <option value="">ពោធិ៍សាត់</option>
+                <option value="">ព្រៃវែង</option>
+                <option value="">រតនគីរី</option>
+                <option value="">សៀមរាប</option>
+                <option value="">ស្ទឹងត្រែង</option>
+                <option value="">ស្វាយរៀង</option>
+                <option value="">តាកែវ</option>
+                <option value="">ត្បូងឃ្មុំ</option>
+            </select>
+            <label for="">លេខទូរស័ព្ទ​ ទំនាក់ទំនង (telephone)*;</label>
+            <input type="tel" name="tel" id="tel" placeholder="0967896888">
+            <label for="">កម្រិតសញ្ញាបត្រ*;</label>
+            <select name="" id="">
+                <option>សូមជ្រើសរើសជំនាញ</option>
+                <option value="">បរិញ្ញាបត្ររងព័ត៌មានវិទ្យា</option>
+                <option value="">បរិញ្ញាបត្រជាន់ខ្ពស់ព័ត៌មានវិទ្យា</option>
+            </select>
+            <label for="">វេនសិក្សា*;</label>
+            <select name="" id="">
+                <option>សូមជ្រើសរើសវេនសិក្សា</option>
+                <option value="">ព្រឹក</option>
+                <option value="">រសៀល</option>
+                <option value="">ល្ងាច</option>
+            </select>
+        </div>
+        <div style="width: 300px;">
+            <h2>ព័ត៌មានបន្ថែម</h2>
+            <section style="display: flex; gap: 20px; justify-content: space-around;">
+                <section>
+                    <label for="">ឪពុកឈ្មោះ;</label>
+                    <input type="text" placeholder="ចាន់ រតនា">
+                    <label for="">ម្ដាយឈ្មោះ;</label>
+                    <input type="text" name="" id="" placeholder="ចាន់ រតនា">
+                    <label for="">ឈ្មោះសាលារៀនរបស់ប្អូន;</label>
+                    <input type="text" placeholder="វិទ្យាល័យបាក់ទូក">
+                </section>
+                <section>
+                    <label for="">លេខទូរស័ព្ទ;</label>
+                    <input type="tel" name="" id="" placeholder="0967896888">
+                    <label for="">លេខទូរស័ព្ទ;</label>
+                    <input type="tel" name="" id="" placeholder="0967896888">
+                    <label for="">មកពីខេត្ត;</label><br>
+                    <select name="" id="">
+                        <option value="">សូមជ្រើសរើសខេត្ត/ក្រុង</option>
+                        <option value="">រាជធានីភ្នំពេញ</option>
+                        <option value="">បន្ទាយមានជ័យ</option>
+                        <option value="">បាត់ដំបង</option>
+                        <option value="">កំពង់ចាម</option>
+                        <option value="">កំពង់ឆ្នាំង</option>
+                        <option value="">កំពង់ស្ពឺ</option>
+                        <option value="">កំពង់ធំ</option>
+                        <option value="">កំពត</option>
+                        <option value="">កណ្ដាល</option>
+                        <option value="">កោះកុង</option>
+                        <option value="">កែប</option>
+                        <option value="">ក្រចេះ</option>
+                        <option value="">មណ្ឌលគីរី</option>
+                        <option value="">ឧត្តរមានជ័យ</option>
+                        <option value="">ប៉ៃលិន</option>
+                        <option value="">ព្រះសីហនុ</option>
+                        <option value="">ព្រះវិហារ</option>
+                        <option value="">ពោធិ៍សាត់</option>
+                        <option value="">ព្រៃវែង</option>
+                        <option value="">រតនគីរី</option>
+                        <option value="">សៀមរាប</option>
+                        <option value="">ស្ទឹងត្រែង</option>
+                        <option value="">ស្វាយរៀង</option>
+                        <option value="">តាកែវ</option>
+                        <option value="">ត្បូងឃ្មុំ</option>
+                    </select>
+                </section>
+            </section>
+            <label for="">ទទួលបាននិទ្ទេសរួម (បើមាន);</label>
+            <select name="" id="">
+                <option value="">ជ្រើសរើសនិទ្ទេស</option>
+                <option value="">A</option>
+                <option value="">B</option>
+                <option value="">C</option>
+                <option value="">D</option>
+                <option value="">E</option>
+                <option value="">F</option>
+            </select>
+            <label for="">អាស័យដ្ឋានបច្ចុប្បន្ន</label>
+            <select name="" id="">
+                <option value="">សូមជ្រើសរើសខេត្ត/ក្រុង</option>
+                <option value="">រាជធានីភ្នំពេញ</option>
+                <option value="">បន្ទាយមានជ័យ</option>
+                <option value="">បាត់ដំបង</option>
+                <option value="">កំពង់ចាម</option>
+                <option value="">កំពង់ឆ្នាំង</option>
+                <option value="">កំពង់ស្ពឺ</option>
+                <option value="">កំពង់ធំ</option>
+                <option value="">កំពត</option>
+                <option value="">កណ្ដាល</option>
+                <option value="">កោះកុង</option>
+                <option value="">កែប</option>
+                <option value="">ក្រចេះ</option>
+                <option value="">មណ្ឌលគីរី</option>
+                <option value="">ឧត្តរមានជ័យ</option>
+                <option value="">ប៉ៃលិន</option>
+                <option value="">ព្រះសីហនុ</option>
+                <option value="">ព្រះវិហារ</option>
+                <option value="">ពោធិ៍សាត់</option>
+                <option value="">ព្រៃវែង</option>
+                <option value="">រតនគីរី</option>
+                <option value="">សៀមរាប</option>
+                <option value="">ស្ទឹងត្រែង</option>
+                <option value="">ស្វាយរៀង</option>
+                <option value="">តាកែវ</option>
+                <option value="">ត្បូងឃ្មុំ</option>
+            </select>
+            <label for="">ស្គាល់ ISTAD តាមរយៈ៖;</label>
+            <input type="text" placeholder="Social Media">
+            <label for="">អ្នកណែនាំ (បើមាន)</label>
+            <input type="text">
+            <label for="">ត្រូវជា (បើមាន)</label>
+            <input type="text" placeholder="មិត្តភក្កិ">
+            <label>រូបថត (បើមាន)</label><br>
+            <label for="photo-upload" style="cursor: pointer; display: block;">
+                <center>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="100" height="100">
+                        <path d="M176 544C96.5 544 32 479.5 32 400C32 336.6 73 282.8 129.9 263.5C128.6 255.8 128 248 128 240C128 160.5 192.5 96 272 96C327.4 96 375.5 127.3 399.6 173.1C413.8 164.8 430.4 160 448 160C501 160 544 203 544 256C544 271.7 540.2 286.6 533.5 299.7C577.5 320 608 364.4 608 416C608 486.7 550.7 544 480 544L176 544zM337 255C327.6 245.6 312.4 245.6 303.1 255L231.1 327C221.7 336.4 221.7 351.6 231.1 360.9C240.5 370.2 255.7 370.3 265 360.9L296 329.9L296 432C296 445.3 306.7 456 320 456C333.3 456 344 445.3 344 432L344 329.9L375 360.9C384.4 370.3 399.6 370.3 408.9 360.9C418.2 351.5 418.3 336.3 408.9 327L336.9 255z"/>
+                    </svg>
+                </center>
+            </label>
+
+            <br>
+            សូមបង្ហាញរូបថតដែលអាចមើលឃើញមុខរបស់អ្នក។<br>
+
+            <input type="file" id="photo-upload" accept=".jpg,.jpeg,.png,.pdf" style="display: none;"><br>
+
+            ប្រភេទឯកសារ JPG, PNG ឬ PDF, ទំហំឯកសារមិនលើសពី 10MB<br><br>
+            <label>គំរូរូបថត</label>
+            <fieldset>
+                
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                    <path d="M320 312C386.3 312 440 258.3 440 192C440 125.7 386.3 72 320 72C253.7 72 200 125.7 200 192C200 258.3 253.7 312 320 312zM290.3 368C191.8 368 112 447.8 112 546.3C112 562.7 125.3 576 141.7 576L498.3 576C514.7 576 528 562.7 528 546.3C528 447.8 448.2 368 349.7 368L290.3 368z"/>
+                </svg>
+            </fieldset>
+            <label for=""></label>
+            <input type="button" value="ចុះឈ្មោះ" style="background-color: rgb(39, 39, 178); width: 75px; color: aliceblue;">
+        </div>
+    </div>
+    </form>
+</body>
+</html>
